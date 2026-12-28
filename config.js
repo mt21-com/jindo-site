@@ -10,8 +10,8 @@ window.SITE_CONFIG = {
   // the site shows "Address coming soon".
   contract: "0x0000000000000000000000000000000000000000",
 
+  // Only X is linked now.
   xUrl: "https://x.com/JindoGIWA",
-  telegram: "https://t.me/yourinvite",
   memeSubmitUrl:
     "https://x.com/intent/tweet?text=meme%20for%20%24JINDO%20%40JindoGIWA",
 
@@ -24,15 +24,8 @@ window.SITE_CONFIG = {
     "The dog does not chase pumps."
   ],
 
-  boofLines: [
-    "Boof.",
-    "The dog does not read charts.",
-    "No roadmap. Just a dog on a roof.",
-    "Tails says: still good boy.",
-    "Unbothered. Unlost. On the giwa.",
-    "Sit. Stay. Accumulate.",
-    "Watching the street. Not the candles."
-  ],
+  // Fixed one-liner — shows the same every refresh.
+  boof: "Sit. Stay. Accumulate.",
 
   story: {
     title: "Who is Jindo?",
