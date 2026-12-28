@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>$JINDO — Good boy, on-chain</title>
+  <meta name="description" content="A Jindo on the giwa tiles. Loyal. Quiet. Extremely on-chain." />
+  <link rel="icon" id="favicon" href="assets/pfp.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <img id="hero-pfp" class="hero-pfp" src="assets/pfp.png"
+         alt="$JINDO symbol" />
+    <h1 id="token-title">$JINDO</h1>
+    <p id="tagline" class="tagline"></p>
+    <div class="btn-row">
+      <button id="pet-btn" class="btn btn-primary">Pet the dog</button>
+      <a id="x-btn" class="btn" href="#">Follow on X</a>
+      <a id="tg-btn" class="btn" href="#">Join Telegram</a>
+    </div>
+  </header>
+
+  <!-- ===== BOOF BOARD ===== -->
+  <section class="section">
+    <h2>The Boof Board</h2>
+    <p id="boof" class="boof"></p>
+  </section>
+
+  <!-- ===== ON-CHAIN (address only) ===== -->
+  <section class="section section-ca">
+    <h2>On-chain, briefly</h2>
+    <p class="muted">Chain: <span id="chain">GIWA</span></p>
+    <div class="ca-row">
+      <code id="ca" class="ca"></code>
+      <button id="copy-btn" class="btn btn-primary">Copy Contract</button>
+    </div>
+  </section>
+
+  <!-- ===== THE WALL: swap meme images here ===== -->
+  <section class="section">
+    <h2>The Wall</h2>
+    <div class="wall" id="wall">
+      <img src="assets/meme-01.png" alt="Community meme" />
+      <img src="assets/meme-02.png" alt="Community meme" />
+      <img src="assets/meme-03.png" alt="Community meme" />
+    </div>
+    <div class="btn-row">
+      <a id="meme-btn" class="btn" href="#">Submit a Meme</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p id="disclaimer" class="muted"></p>
+  </footer>
+
+  <div id="toast" class="toast">Copied</div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
