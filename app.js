@@ -7,7 +7,7 @@
   // ---- basic text ----
   $("token-title").textContent = C.tokenName;
   $("tagline").textContent = pick(C.taglines);
-  $("boof").textContent = pick(C.boofLines);
+  $("boof").textContent = C.boof;
   $("disclaimer").textContent = C.disclaimer;
   $("chain").textContent = C.chain;
 
@@ -15,9 +15,8 @@
   $("hero-pfp").src = C.image;
   $("favicon").href = C.image;
 
-  // ---- links ----
+  // ---- links (X only) ----
   $("x-btn").href = C.xUrl;
-  $("tg-btn").href = C.telegram;
   $("meme-btn").href = C.memeSubmitUrl;
 
   // ---- story ----
