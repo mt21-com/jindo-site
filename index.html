@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>$JINDO — Good boy, on-chain</title>
-  <meta name="description" content="A Jindo on the giwa tiles. Loyal. Quiet. Extremely on-chain." />
+  <meta name="description"
+        content="A Jindo on the giwa tiles. Loyal. Quiet. Extremely on-chain." />
   <link rel="icon" id="favicon" href="assets/pfp.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -29,8 +30,33 @@
     <p id="boof" class="boof"></p>
   </section>
 
-  <!-- ===== ON-CHAIN (address only, no buy button) ===== -->
-  <section class="section section-ca">
+  <!-- ===== THE STORY ===== -->
+  <section class="section">
+    <h2 id="story-title">Who is Jindo?</h2>
+    <div id="story-body"></div>
+    <div class="value-grid" id="story-values"></div>
+  </section>
+
+  <!-- ===== THE GIWA ===== -->
+  <section class="section">
+    <h2 id="roof-title">What even is a giwa?</h2>
+    <p id="roof-text" class="prose"></p>
+  </section>
+
+  <!-- ===== WHY ===== -->
+  <section class="section">
+    <h2 id="why-title">Why a dog on a roof?</h2>
+    <ul id="why-list" class="checklist"></ul>
+  </section>
+
+  <!-- ===== RULES ===== -->
+  <section class="section">
+    <h2 id="rules-title">The Good Boy Rules</h2>
+    <ol id="rules-list" class="numbered"></ol>
+  </section>
+
+  <!-- ===== ON-CHAIN ===== -->
+  <section class="section">
     <h2>On-chain, briefly</h2>
     <p class="muted">Chain: <span id="chain">GIWA</span></p>
     <div class="ca-row">
@@ -39,8 +65,7 @@
     </div>
   </section>
 
-  <!-- ===== THE WALL: meme images live here ===== -->
-  <!-- Image files needed in assets/: meme-01.png, meme-02.png, meme-03.png -->
+  <!-- ===== THE WALL ===== -->
   <section class="section">
     <h2>The Wall</h2>
     <div class="wall" id="wall">
@@ -57,7 +82,7 @@
     <p id="disclaimer" class="muted"></p>
   </footer>
 
-  <div id="toast" class="toast">Copied</div>
+  <div id="toast" class="toast">Copied!</div>
   <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
